@@ -384,6 +384,30 @@
                         <button class="btn btn-secondary" data-modal="modal-avionics">More</button>
                     </div>
                 </div>
+                <div class="project-card" data-category="ascend robotics">
+                    <div class="project-image">
+                        <img loading="lazy" src="web/cage_side.jpg" alt="ASCEND ATV with paramotor cage mounted for ground testing" class="project-image" style="object-position: center 60%;">
+                    </div>
+                    <div class="project-content">
+                        <h3>Paramotor Cage Integration</h3>
+                        <p>Led the physical prototyping of the first ATV-to-paramotor cage connection on ASCEND's flying ATV, built for ground testing to see how the vehicle handled with the cage before committing to a flight-rated mount.</p>
+                        <div class="project-results">
+                            <h4>Results</h4>
+                            <ul>
+                                <li>Cage mounted and driven remotely in ground tests</li>
+                                <li>Identified that the two-link connection could not carry thrust loads</li>
+                                <li>Defined a truss-braced, snap-in cradle concept for the next iteration</li>
+                            </ul>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Prototyping</span>
+                            <span class="tag">System Integration</span>
+                            <span class="tag">Build-Test-Fix</span>
+                            <span class="tag">Structural Design</span>
+                        </div>
+                        <button class="btn btn-secondary" data-modal="modal-cage">More</button>
+                    </div>
+                </div>
             </div>
 
             <h2 class="section-title more-projects-title">More Projects</h2>
@@ -683,6 +707,77 @@
       <li><strong>$195</strong> bill of materials (39% of budget) vs. $12,900+ for commercial testers</li>
       <li><strong>~0.1 mm</strong> positioning, verified by dial indicator</li>
       <li>Verification plan covering all 31 specs (slip test, load-cell calibration with certified masses, peak-force repeatability)</li>
+    </ul>
+  </div>
+</div>
+
+<div id="modal-cage" class="modal">
+  <div class="modal-content large">
+    <span class="close">&times;</span>
+    <h2>Paramotor Cage Integration: Ground-Test Prototype</h2>
+
+    <div class="carousel">
+        <div class="carousel-main">
+            <img loading="lazy" src="web/cage_side.jpg" class="active" alt="Side view: cage mounted to the ATV with two linkages">
+            <img loading="lazy" src="web/cage_front.jpg" alt="Rear view during ground testing" style="display: none;">
+            <img loading="lazy" src="web/cage_wing.jpg" alt="ATV with cage and paramotor wing on the test field" style="display: none;">
+            <img loading="lazy" src="web/cage_shop.jpg" alt="Cage and motor plate during assembly in the shop" style="display: none;">
+        </div>
+        <div class="carousel-thumbs">
+            <img loading="lazy" src="web/cage_side.jpg" alt="Side view: cage mounted to the ATV with two linkages" class="active-thumb">
+            <img loading="lazy" src="web/cage_front.jpg" alt="Rear view during ground testing">
+            <img loading="lazy" src="web/cage_wing.jpg" alt="ATV with cage and paramotor wing on the test field">
+            <img loading="lazy" src="web/cage_shop.jpg" alt="Cage and motor plate during assembly in the shop">
+        </div>
+    </div>
+
+    <h3>Skills Used</h3>
+    <div class="project-tags">
+        <span class="tag">Prototyping</span>
+        <span class="tag">System Integration</span>
+        <span class="tag">Build-Test-Fix</span>
+        <span class="tag">Structural Design</span>
+    </div>
+
+    <h3 class="cs-head">Problem</h3>
+    <p>
+      ASCEND's flying ATV carries a paramotor: a propeller and motor inside a large protective cage, with a wing that lifts the vehicle.
+      Before designing a <strong>flight-rated</strong> connection, the team needed to see how the ATV behaved on the ground with the
+      cage mounted: fit, clearances, and handling while driving it remotely.
+    </p>
+
+    <h3 class="cs-head">My Role</h3>
+    <p>
+      I oversaw the CAD for the ATV-to-cage connection and <strong>led the physical prototyping</strong>: building the mount,
+      installing the cage, and running the ground tests.
+    </p>
+
+    <h3 class="cs-head">Approach</h3>
+    <h4 class="cs-sub">First Iteration: Ground-Test Connection</h4>
+    <p>
+      To get the cage on the vehicle quickly, the first prototype connected it to the frame with <strong>two simple linkages</strong>.
+      It was built for visual and ground testing only, not to carry propulsion thrust, so we could drive the ATV remotely and learn
+      how the integrated system behaved before investing in a structural design.
+    </p>
+
+    <h4 class="cs-sub">What We Learned</h4>
+    <p>
+      Seeing the integrated system made the limits of the two-link layout clear: long, unbraced members concentrate load in single bars,
+      so this connection could not take the thrust from the propeller in flight.
+    </p>
+
+    <h4 class="cs-sub">Next Iteration: Truss-Braced Cradle</h4>
+    <p>
+      Working with a professional welder, we defined a concept for a connection <strong>close to the main structure</strong>: short members
+      arranged as <strong>trusses</strong> to keep the load in any single bar low, with the cage <strong>snapping into a seat</strong> on the
+      structure for quick, repeatable mounting.
+    </p>
+
+    <h3 class="cs-head">Results</h3>
+    <ul>
+      <li>Cage mounted and driven remotely in ground tests on the full vehicle</li>
+      <li>Identified early that the two-link connection could not carry thrust loads</li>
+      <li>Defined a truss-braced, snap-in cradle concept as the flight-rated next step</li>
     </ul>
   </div>
 </div>
