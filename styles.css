@@ -1495,7 +1495,10 @@ body {
 .hero-involvement-label { display: block; color: var(--ut-orange); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.45rem; }
 .hero-involvement-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
 .inv-chip { font-size: 0.8rem; color: #eee; padding: 0.3rem 0.75rem; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 9999px; background: rgba(255, 255, 255, 0.04); }
-.inv-chip em { font-style: normal; color: #aaa; margin-left: 0.2rem; }
+.inv-chip { display: inline-flex; align-items: center; gap: 0.4rem; }
+.inv-chip em { font-style: normal; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.03em; color: #fff; padding: 0.08rem 0.45rem; border-radius: 9999px; }
+.inv-chip em.org-ut { background: #BF5700; }           /* UT burnt orange */
+.inv-chip em.org-mc { background: #215732; box-shadow: inset 0 0 0 1px rgba(255, 209, 0, 0.55); } /* Midland College green, MC yellow edge */
 .hero-buttons { flex-wrap: wrap; }
 .hero-buttons .btn i { margin-right: 0.35rem; }
 
