@@ -212,8 +212,8 @@ body {
 }
 
 .profile-image {
-    width: 400px; /* adjust size if needed */
-    height: 400px;
+    width: min(400px, 80vw); /* adjust size if needed */
+    height: min(400px, 80vw);
     border-radius: 50%; /* makes it circular */
     object-fit: cover; /* keeps proportions correct */
     box-shadow: 0 0 20px rgba(0, 0, 0, 0.4); /* optional glow */
@@ -1491,6 +1491,11 @@ body {
   border: 1px solid rgba(191, 87, 0, 0.45); border-radius: 12px; background: rgba(191, 87, 0, 0.08); }
 .hero-stat strong { color: var(--ut-orange); font-size: 1.5rem; line-height: 1.1; }
 .hero-stat span { color: #ddd; font-size: 0.78rem; line-height: 1.3; }
+.hero-involvement { max-width: 560px; margin: -0.6rem 0 1.6rem; }
+.hero-involvement-label { display: block; color: var(--ut-orange); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.45rem; }
+.hero-involvement-chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.inv-chip { font-size: 0.8rem; color: #eee; padding: 0.3rem 0.75rem; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 9999px; background: rgba(255, 255, 255, 0.04); }
+.inv-chip em { font-style: normal; color: #aaa; margin-left: 0.2rem; }
 .hero-buttons { flex-wrap: wrap; }
 .hero-buttons .btn i { margin-right: 0.35rem; }
 
@@ -1517,4 +1522,6 @@ body {
 @media (max-width: 768px) {
   .hero-stats { flex-wrap: wrap; justify-content: center; }
   .hero-stat { min-width: 120px; flex: 1 1 120px; }
+  .hero-involvement { margin-left: auto; margin-right: auto; text-align: center; }
+  .hero-involvement-chips { justify-content: center; }
 }
